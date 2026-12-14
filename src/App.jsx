@@ -16,6 +16,152 @@ import { FaFacebookF, FaInstagram, FaYoutube, FaWhatsapp } from 'react-icons/fa'
 // ✅ Local Logo Import
 import logo from './assets/logo.png';
 
+// ✅ नई फाइलें इम्पोर्ट करें
+import DigitalMarketingAdugodi from "./pages/DigitalMarketingAdugodi";
+import DigitalMarketingOnlineClass from "./pages/DigitalMarketingOnlineClass";
+import DigitalMarketingCourseOnline from "./pages/DigitalMarketingCourseOnline";
+
+// ✅ NEW Blog Page Imports
+import BestDigitalMarketingCourses from "./pages/BestDigitalMarketingCourses";
+import DigitalMarketingTraining from "./pages/DigitalMarketingTraining";
+import DigitalMarketingClassesBihar from "./pages/DigitalMarketingClassesBihar";
+import DigitalMarketingCertificationCourse from "./pages/DigitalMarketingCertificationCourse";
+import BestOnlineDigitalMarketingCourses from "./pages/BestOnlineDigitalMarketingCourses";
+import DigitalMarketingCourseBihar from "./pages/DigitalMarketingCourseBihar";
+import DigitalMarketingCourse from "./pages/DigitalMarketingCourse";
+import DigitalMarketingOnlineClassBihar from "./pages/DigitalMarketingOnlineClassBihar";
+import DigitalMarketingClasses from "./pages/DigitalMarketingClasses";
+import DigitalMarketingCourseOnlineBihar from "./pages/DigitalMarketingCourseOnlineBihar";
+import DigitalMarketingClassesOdisha from "./pages/DigitalMarketingClassesOdisha";
+import DigitalMarketingTrainingBihar from "./pages/DigitalMarketingTrainingBihar";
+import DigitalMarketingOnlineClassOdisha from "./pages/DigitalMarketingOnlineClassOdisha";
+import DigitalMarketingCertificationCourseBihar from "./pages/DigitalMarketingCertificationCourseBihar";
+import DigitalMarketingCourseOnlineOdisha from "./pages/DigitalMarketingCourseOnlineOdisha";
+import BestOnlineDigitalMarketingCoursesBihar from "./pages/BestOnlineDigitalMarketingCoursesBihar";
+import BestDigitalMarketingCoursesOdisha from "./pages/BestDigitalMarketingCoursesOdisha";
+import DigitalMarketingClassesAndhraPradesh from "./pages/DigitalMarketingClassesAndhraPradesh";
+import DigitalMarketingCourseAndhraPradesh from "./pages/DigitalMarketingCourseAndhraPradesh";
+import DigitalMarketingOnlineClassAndhraPradesh from "./pages/DigitalMarketingOnlineClassAndhraPradesh";
+import DigitalMarketingCourseOnlineAndhraPradesh from "./pages/DigitalMarketingCourseOnlineAndhraPradesh";
+import BestDigitalMarketingCoursesAndhraPradesh from "./pages/BestDigitalMarketingCoursesAndhraPradesh";
+import DigitalMarketingTrainingAndhraPradesh from "./pages/DigitalMarketingTrainingAndhraPradesh";
+import DigitalMarketingCertificationCourseAndhraPradesh from "./pages/DigitalMarketingCertificationCourseAndhraPradesh";
+import BestOnlineDigitalMarketingCoursesAndhraPradesh from "./pages/BestOnlineDigitalMarketingCoursesAndhraPradesh";
+import DigitalMarketingClassesArunachalPradesh from "./pages/DigitalMarketingClassesArunachalPradesh";
+import DigitalMarketingCourseArunachalPradesh from "./pages/DigitalMarketingCourseArunachalPradesh";
+import DigitalMarketingOnlineClassArunachalPradesh from "./pages/DigitalMarketingOnlineClassArunachalPradesh";
+import DigitalMarketingCourseOnlineArunachalPradesh from "./pages/DigitalMarketingCourseOnlineArunachalPradesh";
+import BestDigitalMarketingCoursesArunachalPradesh from "./pages/BestDigitalMarketingCoursesArunachalPradesh";
+import DigitalMarketingTrainingArunachalPradesh from "./pages/DigitalMarketingTrainingArunachalPradesh";
+import DigitalMarketingCertificationCourseArunachalPradesh from "./pages/DigitalMarketingCertificationCourseArunachalPradesh";
+import BestOnlineDigitalMarketingCoursesArunachalPradesh from "./pages/BestOnlineDigitalMarketingCoursesArunachalPradesh";
+import DigitalMarketingClassesAssam from "./pages/DigitalMarketingClassesAssam";
+import DigitalMarketingCourseAssam from "./pages/DigitalMarketingCourseAssam";
+import DigitalMarketingOnlineClassAssam from "./pages/DigitalMarketingOnlineClassAssam";
+import DigitalMarketingCourseOnlineAssam from "./pages/DigitalMarketingCourseOnlineAssam";
+import BestDigitalMarketingCoursesAssam from "./pages/BestDigitalMarketingCoursesAssam";
+import DigitalMarketingTrainingAssam from "./pages/DigitalMarketingTrainingAssam";
+import DigitalMarketingCertificationCourseAssam from "./pages/DigitalMarketingCertificationCourseAssam";
+import BestOnlineDigitalMarketingCoursesAssam from "./pages/BestOnlineDigitalMarketingCoursesAssam";
+import DigitalMarketingClassesChhattisgarh from "./pages/DigitalMarketingClassesChhattisgarh";
+import DigitalMarketingCourseChhattisgarh from "./pages/DigitalMarketingCourseChhattisgarh";
+import DigitalMarketingOnlineClassChhattisgarh from "./pages/DigitalMarketingOnlineClassChhattisgarh";
+import DigitalMarketingCourseOnlineChhattisgarh from "./pages/DigitalMarketingCourseOnlineChhattisgarh";
+import BestDigitalMarketingCoursesChhattisgarh from "./pages/BestDigitalMarketingCoursesChhattisgarh";
+import DigitalMarketingTrainingChhattisgarh from "./pages/DigitalMarketingTrainingChhattisgarh";
+import DigitalMarketingCertificationCourseChhattisgarh from "./pages/DigitalMarketingCertificationCourseChhattisgarh";
+import BestOnlineDigitalMarketingCoursesChhattisgarh from "./pages/BestOnlineDigitalMarketingCoursesChhattisgarh";
+import DigitalMarketingClassesGoa from "./pages/DigitalMarketingClassesGoa";
+import DigitalMarketingCourseGoa from "./pages/DigitalMarketingCourseGoa";
+import DigitalMarketingOnlineClassGoa from "./pages/DigitalMarketingOnlineClassGoa";
+import DigitalMarketingCourseOnlineGoa from "./pages/DigitalMarketingCourseOnlineGoa";
+import BestDigitalMarketingCoursesGoa from "./pages/BestDigitalMarketingCoursesGoa";
+import DigitalMarketingTrainingGoa from "./pages/DigitalMarketingTrainingGoa";
+import DigitalMarketingCertificationCourseGoa from "./pages/DigitalMarketingCertificationCourseGoa";
+import BestOnlineDigitalMarketingCoursesGoa from "./pages/BestOnlineDigitalMarketingCoursesGoa";
+import DigitalMarketingClassesGujarat from "./pages/DigitalMarketingClassesGujarat";
+import DigitalMarketingCourseGujarat from "./pages/DigitalMarketingCourseGujarat";
+import DigitalMarketingOnlineClassGujarat from "./pages/DigitalMarketingOnlineClassGujarat";
+import DigitalMarketingCourseOnlineGujarat from "./pages/DigitalMarketingCourseOnlineGujarat";
+import BestDigitalMarketingCoursesGujarat from "./pages/BestDigitalMarketingCoursesGujarat";
+import DigitalMarketingTrainingGujarat from "./pages/DigitalMarketingTrainingGujarat";
+import DigitalMarketingCertificationCourseGujarat from "./pages/DigitalMarketingCertificationCourseGujarat";
+import BestOnlineDigitalMarketingCoursesGujarat from "./pages/BestOnlineDigitalMarketingCoursesGujarat";
+import DigitalMarketingClassesHaryana from "./pages/DigitalMarketingClassesHaryana";
+import DigitalMarketingCourseHaryana from "./pages/DigitalMarketingCourseHaryana";
+import DigitalMarketingOnlineClassHaryana from "./pages/DigitalMarketingOnlineClassHaryana";
+import DigitalMarketingCourseOnlineHaryana from "./pages/DigitalMarketingCourseOnlineHaryana";
+import BestDigitalMarketingCoursesHaryana from "./pages/BestDigitalMarketingCoursesHaryana";
+import DigitalMarketingTrainingHaryana from "./pages/DigitalMarketingTrainingHaryana";
+import DigitalMarketingCertificationCourseHaryana from "./pages/DigitalMarketingCertificationCourseHaryana";
+import BestOnlineDigitalMarketingCoursesHaryana from "./pages/BestOnlineDigitalMarketingCoursesHaryana";
+import DigitalMarketingClassesHimachalPradesh from "./pages/igitalMarketingClassesHimachalPradesh";
+import DigitalMarketingCourseHimachalPradesh from "./pages/DigitalMarketingCourseHimachalPradesh";
+import DigitalMarketingOnlineClassHimachalPradesh from "./pages/DigitalMarketingOnlineClassHimachalPradesh";
+import DigitalMarketingCourseOnlineHimachalPradesh from "./pages/DigitalMarketingCourseOnlineHimachalPradesh";
+import BestDigitalMarketingCoursesHimachalPradesh from "./pages/BestDigitalMarketingCoursesHimachalPradesh";
+import DigitalMarketingTrainingHimachalPradesh from "./pages/DigitalMarketingTrainingHimachalPradesh";
+import DigitalMarketingCertificationCourseHimachalPradesh from "./pages/DigitalMarketingCertificationCourseHimachalPradesh";
+import BestOnlineDigitalMarketingCoursesHimachalPradesh from "./pages/BestOnlineDigitalMarketingCoursesHimachalPradesh";
+import DigitalMarketingClassesJharkhand from "./pages/DigitalMarketingClassesJharkhand";
+import DigitalMarketingCourseJharkhand from "./pages/DigitalMarketingCourseJharkhand";
+import DigitalMarketingOnlineClassJharkhand from "./pages/DigitalMarketingOnlineClassJharkhand";
+import DigitalMarketingCourseOnlineJharkhand from "./pages/DigitalMarketingCourseOnlineJharkhand";
+import BestDigitalMarketingCoursesJharkhand from "./pages/BestDigitalMarketingCoursesJharkhand";
+import DigitalMarketingTrainingJharkhand from "./pages/DigitalMarketingTrainingJharkhand";
+import DigitalMarketingCertificationCourseJharkhand from "./pages/DigitalMarketingCertificationCourseJharkhand";
+import BestOnlineDigitalMarketingCoursesJharkhand from "./pages/BestOnlineDigitalMarketingCoursesJharkhand";
+
+// ✅ NEW Blog Routes — Karnataka
+import DigitalMarketingClassesKarnataka from "./pages/DigitalMarketingClassesKarnataka";
+import DigitalMarketingCourseKarnataka from "./pages/DigitalMarketingCourseKarnataka";
+import DigitalMarketingOnlineClassKarnataka from "./pages/DigitalMarketingOnlineClassKarnataka";
+import DigitalMarketingCourseOnlineKarnataka from "./pages/DigitalMarketingCourseOnlineKarnataka";
+import DigitalMarketingTrainingKarnataka from "./pages/DigitalMarketingTrainingKarnataka";
+import DigitalMarketingCertificationCourseKarnataka from "./pages/DigitalMarketingCertificationCourseKarnataka";
+import BestDigitalMarketingCoursesKarnataka from "./pages/BestDigitalMarketingCoursesKarnataka";
+import BestOnlineDigitalMarketingCoursesKarnataka from "./pages/BestOnlineDigitalMarketingCoursesKarnataka";
+
+// ✅ NEW Blog Routes — Kerala
+import DigitalMarketingClassesKerala from "./pages/DigitalMarketingClassesKerala";
+import DigitalMarketingCourseKerala from "./pages/DigitalMarketingCourseKerala";
+import DigitalMarketingOnlineClassKerala from "./pages/DigitalMarketingOnlineClassKerala";
+import DigitalMarketingCourseOnlineKerala from "./pages/DigitalMarketingCourseOnlineKerala";
+import DigitalMarketingTrainingKerala from "./pages/DigitalMarketingTrainingKerala";
+import DigitalMarketingCertificationKerala from "./pages/DigitalMarketingCertificationKerala";
+import BestDigitalMarketingCoursesKerala from "./pages/BestDigitalMarketingCoursesKerala";
+import BestOnlineDigitalMarketingCoursesKerala from "./pages/BestOnlineDigitalMarketingCoursesKerala";
+
+// ✅ NEW Blog Routes — Madhya Pradesh
+import DigitalMarketingClassesMadhyaPradesh from "./pages/DigitalMarketingClassesMadhyaPradesh";
+import DigitalMarketingCourseMadhyaPradesh from "./pages/DigitalMarketingCourseMadhyaPradesh";
+import DigitalMarketingOnlineClassMadhyaPradesh from "./pages/DigitalMarketingOnlineClassMadhyaPradesh";
+import DigitalMarketingCourseOnlineMadhyaPradesh from "./pages/DigitalMarketingCourseOnlineMadhyaPradesh";
+import DigitalMarketingTrainingMadhyaPradesh from "./pages/DigitalMarketingTrainingMadhyaPradesh";
+import DigitalMarketingCertificationMadhyaPradesh from "./pages/DigitalMarketingCertificationMadhyaPradesh";
+import BestDigitalMarketingCoursesMadhyaPradesh from "./pages/BestDigitalMarketingCoursesMadhyaPradesh";
+import BestOnlineDigitalMarketingCoursesMadhyaPradesh from "./pages/BestOnlineDigitalMarketingCoursesMadhyaPradesh";
+
+// ✅ NEW Blog Routes — Maharashtra
+import DigitalMarketingClassesMaharashtra from "./pages/DigitalMarketingClassesMaharashtra";
+import DigitalMarketingCourseMaharashtra from "./pages/DigitalMarketingCourseMaharashtra";
+import DigitalMarketingOnlineClassMaharashtra from "./pages/DigitalMarketingOnlineClassMaharashtra";
+import DigitalMarketingCourseOnlineMaharashtra from "./pages/DigitalMarketingCourseOnlineMaharashtra";
+import DigitalMarketingTrainingMaharashtra from "./pages/DigitalMarketingTrainingMaharashtra";
+import DigitalMarketingCertificationMaharashtra from "./pages/DigitalMarketingCertificationMaharashtra";
+import BestDigitalMarketingCoursesMaharashtra from "./pages/BestDigitalMarketingCoursesMaharashtra";
+import BestOnlineDigitalMarketingCoursesMaharashtra from "./pages/BestOnlineDigitalMarketingCoursesMaharashtra";
+
+// ✅ NEW Blog Routes — Manipur
+import DigitalMarketingClassesManipur from "./pages/DigitalMarketingClassesManipur";
+import DigitalMarketingCourseManipur from "./pages/DigitalMarketingCourseManipur";
+import DigitalMarketingOnlineClassManipur from "./pages/DigitalMarketingOnlineClassManipur";
+import DigitalMarketingCourseOnlineManipur from "./pages/DigitalMarketingCourseOnlineManipur";
+import DigitalMarketingTrainingManipur from "./pages/DigitalMarketingTrainingManipur";
+import DigitalMarketingCertificationManipur from "./pages/DigitalMarketingCertificationManipur";
+import BestDigitalMarketingCoursesManipur from "./pages/BestDigitalMarketingCoursesManipur";
+import BestOnlineDigitalMarketingCoursesManipur from "./pages/BestOnlineDigitalMarketingCoursesManipur";
+
 // ✅ Import all 16 Gallery Images
 import g1 from './assets/gallery/1.jpeg';
 import g2 from './assets/gallery/2.jpeg';
@@ -57,8 +203,8 @@ const BRAND = {
 const NAV_LINKS = [
   { name: 'Home', path: '/' },
   { name: 'About', path: '/about' },
-  { 
-    name: 'Courses', 
+  {
+    name: 'Courses',
     path: '/courses',
     isDropdown: true,
     subItems: [
@@ -216,7 +362,6 @@ function WelcomePopup() {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
-    // Show popup after 2 seconds on load
     const timer = setTimeout(() => {
       setIsOpen(true);
     }, 2000);
@@ -228,9 +373,8 @@ function WelcomePopup() {
   return (
     <div className="fixed inset-0 z-[200] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
       <div className="relative bg-[#0F172A] border border-[#00E5FF]/40 rounded-3xl max-w-md w-full p-8 text-center shadow-2xl animate-[float_6s_ease-in-out_infinite]">
-        
-        {/* Close Button */}
-        <button 
+
+        <button
           onClick={() => setIsOpen(false)}
           className="absolute top-4 right-4 text-white/50 hover:text-white bg-white/5 hover:bg-white/10 p-2 rounded-full transition"
           aria-label="Close"
@@ -250,14 +394,14 @@ function WelcomePopup() {
         </p>
 
         <div className="flex flex-col gap-3">
-          <Link 
-            to="/courses" 
+          <Link
+            to="/courses"
             onClick={() => setIsOpen(false)}
             className="w-full bg-gradient-to-r from-[#1E40AF] to-[#7C3AED] text-white font-bold py-3.5 rounded-xl hover:shadow-lg transition btn-shine"
           >
             Explore Courses
           </Link>
-          <button 
+          <button
             onClick={() => setIsOpen(false)}
             className="w-full text-white/50 hover:text-white text-sm font-medium py-2 transition"
           >
@@ -339,7 +483,7 @@ function Navbar() {
 
       <div className={`transition-all duration-300 ${scrolled ? 'bg-[#0B1120]/95 backdrop-blur-2xl border-b border-[#00E5FF]/20 shadow-lg' : 'bg-[#0B1120] border-b border-white/5'}`}>
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
-          
+
           <Link to="/" className="shrink-0">
             <Logo />
           </Link>
@@ -368,9 +512,9 @@ function Navbar() {
                 </NavLink>
               )
             ))}
-            
+
             <div className="w-px h-6 bg-white/10 mx-2" />
-            
+
             <Link to="/pay" className="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 hover:bg-white/20 text-white font-bold px-4 py-2 rounded-lg transition text-sm">
               <CreditCard size={14} /> Pay Now
             </Link>
@@ -414,7 +558,7 @@ function Navbar() {
                 )}
               </div>
             ))}
-            
+
             <div className="flex gap-2 mt-4 pt-4 border-t border-white/10">
               <Link to="/pay" onClick={() => setOpen(false)} className="flex-1 inline-flex items-center justify-center gap-2 bg-white/10 border border-white/20 text-white font-bold px-4 py-3 rounded-xl text-sm">
                 <CreditCard size={14} /> Pay Now
@@ -579,10 +723,10 @@ function HomeAbout() {
    📚 COURSES DATA & COMPONENT
    ============================================================ */
 const COURSES = [
-  { 
+  {
     id:'python', color:'#3776AB', img: 'https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&q=80',
-    title:'Python Programming', tag:'Beginner', 
-    desc:'Python proficiency opens doors to lucrative career opportunities in software development, data analysis, and automation, making it a must-have skill for aspiring tech professionals worldwide.', 
+    title:'Python Programming', tag:'Beginner',
+    desc:'Python proficiency opens doors to lucrative career opportunities in software development, data analysis, and automation, making it a must-have skill for aspiring tech professionals worldwide.',
     points:['Core syntax & data structures','OOP and functions','Libraries: NumPy, Pandas'],
     overview: 'This course is designed for absolute beginners and those looking to solidify their coding foundation. You will learn to think like a programmer, solve real-world problems, and write clean, efficient Python code.',
     curriculum: [
@@ -594,10 +738,10 @@ const COURSES = [
     ],
     benefits: ['High demand in the job market', 'Basis for AI and Data Science', 'Automate repetitive tasks']
   },
-  { 
+  {
     id:'genai', color:'#A855F7', img: 'https://images.unsplash.com/photo-1655720828018-edd2daec9349?w=600&q=80',
-    title:'Generative AI', tag:'Trending', 
-    desc:'Generative AI opens career paths in content creation, product design, and AI engineering — letting you build systems that produce text, images, and code across industries.', 
+    title:'Generative AI', tag:'Trending',
+    desc:'Generative AI opens career paths in content creation, product design, and AI engineering — letting you build systems that produce text, images, and code across industries.',
     points:['LLMs & prompt engineering','Diffusion models','Project: custom AI assistant'],
     overview: 'Dive deep into the world of Large Language Models (LLMs) and image generation. Learn how to harness the power of OpenAI, Stable Diffusion, and LangChain to build next-generation AI applications.',
     curriculum: [
@@ -609,10 +753,10 @@ const COURSES = [
     ],
     benefits: ['Create your own AI SaaS', 'Automate content creation', 'Become a Prompt Engineer']
   },
-  { 
+  {
     id:'digital-marketing-ai', color:'#F59E0B', img: 'https://images.unsplash.com/photo-1557838923-2985c318be48?w=600&q=80',
-    title:'Digital Marketing with AI Tools', tag:'New', 
-    desc:'Master the future of marketing by integrating AI tools into your campaigns. Learn SEO, content generation, and data-driven advertising.', 
+    title:'Digital Marketing with AI Tools', tag:'New',
+    desc:'Master the future of marketing by integrating AI tools into your campaigns. Learn SEO, content generation, and data-driven advertising.',
     points:['AI Copywriting & Design','SEO Automation','Performance Marketing with AI'],
     overview: 'Traditional digital marketing is evolving. This course teaches you how to 10x your productivity and campaign results by using AI tools for copywriting, graphic design, video creation, and data analysis.',
     curriculum: [
@@ -624,10 +768,10 @@ const COURSES = [
     ],
     benefits: ['Run campaigns faster', 'Reduce ad spend waste', 'High demand for AI-savvy marketers']
   },
-  { 
+  {
     id:'robotics', color:'#EF4444', img: 'https://images.unsplash.com/photo-1561144257-e32e8efc6c4f?w=600&q=80',
-    title:'Robotics', tag:'Hands-On', 
-    desc:'Robotics expertise opens doors to cutting-edge careers in automation, manufacturing, and intelligent systems — empowering you to design and program machines that operate in the real world.', 
+    title:'Robotics', tag:'Hands-On',
+    desc:'Robotics expertise opens doors to cutting-edge careers in automation, manufacturing, and intelligent systems — empowering you to design and program machines that operate in the real world.',
     points:['Sensors & actuators','Arduino & Raspberry Pi','Project: autonomous bot'],
     overview: 'Get your hands dirty with hardware! This practical course takes you from understanding basic electronics to building and programming your own autonomous robots using Arduino and ROS.',
     curriculum: [
@@ -639,10 +783,10 @@ const COURSES = [
     ],
     benefits: ['Physical world interaction', 'Core skill for Industry 4.0', 'Perfect for engineering students']
   },
-  { 
+  {
     id:'deep', color:'#00E5FF', img: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80',
-    title:'Deep Learning', tag:'Advanced', 
-    desc:'Deep learning expertise fuels careers in computer vision, NLP, and AI research — equipping you to design neural networks that power the world\'s most advanced AI applications.', 
+    title:'Deep Learning', tag:'Advanced',
+    desc:'Deep learning expertise fuels careers in computer vision, NLP, and AI research — equipping you to design neural networks that power the world\'s most advanced AI applications.',
     points:['CNNs & RNNs','Transformers','TensorFlow & PyTorch'],
     overview: 'Go beyond basic machine learning. Master the deep neural networks that power self-driving cars, facial recognition, and ChatGPT. Built for future AI researchers and engineers.',
     curriculum: [
@@ -654,10 +798,10 @@ const COURSES = [
     ],
     benefits: ['Work on cutting-edge AI', 'High salary potential', 'Prerequisite for AI research']
   },
-  { 
+  {
     id:'ml', color:'#22C55E', img: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&q=80',
-    title:'Machine Learning', tag:'High Demand', 
-    desc:'Machine learning proficiency unlocks high-demand roles in data science, predictive analytics, and AI product development — driving decisions across finance, healthcare, and tech.', 
+    title:'Machine Learning', tag:'High Demand',
+    desc:'Machine learning proficiency unlocks high-demand roles in data science, predictive analytics, and AI product development — driving decisions across finance, healthcare, and tech.',
     points:['Supervised learning','Model evaluation','Project: predictive model'],
     overview: 'Learn how to make machines learn from data. This course covers statistical models, data preprocessing, and algorithms to build predictive systems.',
     curriculum: [
@@ -669,10 +813,10 @@ const COURSES = [
     ],
     benefits: ['Data-driven decision making', 'Core skill for Data Scientists', 'Versatile across industries']
   },
-  { 
+  {
     id:'drone', color:'#F59E0B', img: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600&q=80',
-    title:'Drone Technology', tag:'DGCA Aligned', 
-    desc:'Drone technology expertise opens careers in aerial mapping, surveillance, agriculture, and defence — empowering you to build and fly intelligent UAVs.', 
+    title:'Drone Technology', tag:'DGCA Aligned',
+    desc:'Drone technology expertise opens careers in aerial mapping, surveillance, agriculture, and defence — empowering you to build and fly intelligent UAVs.',
     points:['UAV components & flight dynamics','DGCA regulations & safety','Aerial mapping'],
     overview: 'The sky is no longer the limit. Learn everything about drones—from assembling the hardware and understanding flight controllers to flying legally in India and capturing professional aerial data.',
     curriculum: [
@@ -684,10 +828,10 @@ const COURSES = [
     ],
     benefits: ['Lucrative career in surveying/agri', 'Legal DGCA certification prep', 'Hands-on hardware assembly']
   },
-  { 
+  {
     id:'uiux', color:'#FF2EC4', img: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80',
-    title:'UI/UX Design', tag:'Creative', 
-    desc:'Master the art of creating intuitive, beautiful, and user-centric digital experiences. Learn Figma, wireframing, prototyping, and user research.', 
+    title:'UI/UX Design', tag:'Creative',
+    desc:'Master the art of creating intuitive, beautiful, and user-centric digital experiences. Learn Figma, wireframing, prototyping, and user research.',
     points:['Figma & Prototyping','User Research & Testing','Design Systems & UI Kits'],
     overview: 'This course is perfect for aspiring designers. You will learn the complete UI/UX process from understanding user needs to creating high-fidelity interactive prototypes.',
     curriculum: [
@@ -699,10 +843,10 @@ const COURSES = [
     ],
     benefits: ['High demand for UI/UX designers', 'Freelance friendly', 'Creative and strategic work']
   },
-  { 
+  {
     id:'cloud', color:'#0EA5E9', img: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80',
-    title:'Cloud Computing', tag:'Enterprise', 
-    desc:'Become a cloud architect. Learn AWS, Azure, and Google Cloud to deploy, manage, and scale applications securely in the cloud.', 
+    title:'Cloud Computing', tag:'Enterprise',
+    desc:'Become a cloud architect. Learn AWS, Azure, and Google Cloud to deploy, manage, and scale applications securely in the cloud.',
     points:['AWS & Azure Fundamentals','Cloud Security','DevOps & Deployment'],
     overview: 'Cloud computing is the backbone of modern IT. This course covers cloud architecture, deployment models, and hands-on labs to prepare you for cloud certifications.',
     curriculum: [
@@ -823,19 +967,19 @@ function HappyWake() {
     <section className="bg-[#0B1120] text-white py-20 relative overflow-hidden border-y border-white/5">
       <div className="absolute inset-0 grid-bg opacity-10" />
       <AuroraBG variant="amber" />
-      
+
       <div className="relative max-w-4xl mx-auto px-6 text-center z-10">
         <Reveal direction="zoom">
           <div className="inline-flex items-center justify-center w-24 h-24 rounded-full bg-[#0F172A] border border-white/10 mb-6 relative">
             <div className="absolute inset-0 rounded-full blur-xl opacity-40 animate-pulse" style={{ background: color }}></div>
             <Icon size={48} style={{ color }} className="relative z-10 anim-float" />
           </div>
-          
+
           <h2 className="text-4xl md:text-6xl font-extrabold font-display mb-4">
             {greeting.split(' ')[0]} <span style={{ color }}>{greeting.split(' ')[1]}</span>
           </h2>
           <p className="text-xl text-white/60 mb-8">{sub}</p>
-          
+
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/courses" className="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/30 text-white font-bold px-8 py-4 rounded-xl transition hover:-translate-y-1">
               Explore Courses <ArrowRight size={16} />
@@ -1000,7 +1144,7 @@ function ContactInfo() {
           </Wrap>
         );
       })}
-      
+
       <div className="flex gap-2 mt-6">
         {[
           { icon: FaFacebookF,  href: BRAND.social.facebook,  bg:'#1877F2' },
@@ -1081,7 +1225,7 @@ function NanhiCodePage() {
               One to One and Group Classes available for all the Courses.
             </p>
           </div>
-          
+
           <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
             {nanhiCourses.map((course, i) => (
               <div key={i} className="bg-[#0F172A] border border-white/10 rounded-xl p-4 text-center card-lift hover:border-[#F59E0B]/50 transition">
@@ -1127,7 +1271,7 @@ function TrainingPage() {
               * One to One and Group Classes available for all the Courses.
             </p>
           </div>
-          
+
           <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
             {trainingCourses.map((course, i) => (
               <div key={i} className="bg-[#0F172A] border border-white/10 rounded-xl p-4 text-center card-lift hover:border-[#10B981]/50 transition">
@@ -1196,7 +1340,7 @@ function PayNowPage() {
           </div>
           <h1 className="text-2xl font-bold text-white font-display mb-2">Pay Course Fees</h1>
           <p className="text-white/50 text-sm mb-8">Enter your details to proceed to the secure payment gateway.</p>
-          
+
           <form className="space-y-4 text-left" onSubmit={(e) => { e.preventDefault(); alert("Redirecting to Secure Payment Gateway..."); }}>
             <div>
               <label className="text-xs mono text-white/60 mb-1 block">STUDENT NAME</label>
@@ -1228,7 +1372,7 @@ function PayNowPage() {
 function CourseDetailPage() {
   const { id } = useParams();
   const course = COURSES.find(c => c.id === id);
-  
+
   if (!course) return <div className="min-h-screen pt-32 text-center text-white">Course Not Found</div>;
 
   const hasVideo = course.id === 'robotics' || course.id === 'drone';
@@ -1236,14 +1380,14 @@ function CourseDetailPage() {
 
   return (
     <div className="bg-[#0B1120] min-h-screen text-white pt-20">
-      
+
       {/* Dynamic Hero */}
       <section className="relative h-[60vh] min-h-[400px] overflow-hidden">
         <img src={course.img} alt={course.title} className="absolute inset-0 w-full h-full object-cover opacity-30" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-[#0B1120]/80 to-transparent" />
         <div className="absolute inset-0 grid-bg opacity-30" />
         <AuroraBG variant={isAI ? "brand" : "amber"} />
-        
+
         <div className="relative max-w-7xl mx-auto px-6 h-full flex flex-col justify-end pb-12">
           <Link to="/courses" className="inline-flex items-center gap-2 text-white/50 hover:text-white mb-6 transition">
             <ArrowLeft size={16} /> Back to Courses
@@ -1261,10 +1405,10 @@ function CourseDetailPage() {
 
       {/* Main Content Area */}
       <section className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-12">
-        
+
         {/* Left Column: Details & Curriculum */}
         <div className="md:col-span-2 space-y-12">
-          
+
           {isAI && (
             <div className="p-6 rounded-2xl bg-[#0F172A] border border-[#00E5FF]/30 relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-[#00E5FF]/10 rounded-full blur-2xl" />
@@ -1362,7 +1506,7 @@ function CourseDetailPage() {
 }
 
 /* ============================================================
-   📄 ABOUT PAGE (From your text)
+   📄 ABOUT PAGE
    ============================================================ */
 function AboutPage() {
   return (
@@ -1374,16 +1518,16 @@ function AboutPage() {
           </h1>
           <div className="text-white/70 space-y-6 text-lg leading-relaxed">
             <p>At Eduratnam, we believe in empowering individuals with the knowledge and skills they need to thrive in the ever-evolving landscape of Information Technology. Established with a vision to revolutionize online learning, we are committed to delivering cutting-edge IT training programs that equip our students with the expertise demanded by today's digital world.</p>
-            
+
             <h3 className="text-2xl font-bold text-white mt-8 mb-4">Who We Are:</h3>
             <p>Eduratnam is a leading institute dedicated to providing comprehensive IT training solutions tailored to meet the diverse needs of learners worldwide. With a team of seasoned professionals and industry experts, we offer a dynamic learning environment where innovation, collaboration, and excellence converge.</p>
-            
+
             <h3 className="text-2xl font-bold text-white mt-8 mb-4">What We Offer:</h3>
             <p>Our extensive IT & Digital Marketing training courses cover a wide spectrum of technologies, platforms, and domains. Whether you're a beginner looking to kickstart your IT career or an experienced professional seeking to enhance your skills, we have the perfect program. From programming languages and software development to digital marketing, cloud computing, data science, and beyond, we ensure that our curriculum aligns with the latest industry trends and best practices.</p>
-            
+
             <h3 className="text-2xl font-bold text-white mt-8 mb-4">Our Commitment to Excellence:</h3>
             <p>At Eduratnam, excellence is not just a goal; it's our standard. We are dedicated to providing unparalleled quality education, ensuring that every student receives the guidance, support, and resources needed to achieve their learning objectives and succeed in their IT endeavors.</p>
-            
+
             <h3 className="text-2xl font-bold text-white mt-8 mb-4">Join Us Today:</h3>
             <p>Embark on your journey to IT excellence with Eduratnam. Explore our diverse range of courses, engage with our vibrant learning community, and unlock your full potential in Information Technology. Whether you're pursuing a career in programming, digital marketing, data science, or any other IT field, we're here to help you thrive. Enroll now and take the first step towards a brighter future in technology.</p>
           </div>
@@ -1395,7 +1539,7 @@ function AboutPage() {
 }
 
 /* ============================================================
-   📄 FAQ & BLOG SECTIONS
+   📄 FAQ SECTION
    ============================================================ */
 function HomeFAQ() {
   const faqs = [
@@ -1438,39 +1582,222 @@ function HomeFAQ() {
   );
 }
 
+/* ============================================================
+   ✅ BLOG SECTION — ALL LINKS ADDED
+   ============================================================ */
 function HomeBlog() {
-  const posts = [
-    { id: 1, title: 'Why Generative AI Is the Career Skill of 2025', date: 'Oct 12, 2025', tag: 'AI Trends', img: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80', desc: 'From prompt engineering to building RAG systems — here\'s how to break into the fastest-growing AI field.' },
-    { id: 2, title: 'Build Your First Autonomous Robot in 30 Days', date: 'Oct 05, 2025', tag: 'Robotics', img: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80', desc: 'A step-by-step roadmap from Arduino basics to a self-driving bot — with project files included.' },
-    { id: 3, title: 'DGCA Drone Rules 2025: What Every Pilot Must Know', date: 'Sep 28, 2025', tag: 'Drone Tech', img: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600&q=80', desc: 'A plain-English breakdown of India\'s drone regulations, licences, and safe flying zones.' },
+  const blogLinks = [
+    // General / Main
+    { name: 'Best Digital Marketing Courses', path: '/best-digital-marketing-courses' },
+    { name: 'Digital Marketing Training', path: '/digital-marketing-training' },
+    { name: 'Digital Marketing Course', path: '/digital-marketing-course' },
+    { name: 'Digital Marketing Classes', path: '/digital-marketing-classes' },
+    { name: 'Digital Marketing Certification Course', path: '/digital-marketing-certification-course' },
+    { name: 'Best Online Digital Marketing Courses', path: '/best-online-digital-marketing-courses' },
+    { name: 'Digital Marketing Online Class', path: '/digital-marketing-online-class' },
+    { name: 'Digital Marketing Course Online', path: '/digital-marketing-course-online' },
+    { name: 'Best Digital Marketing Courses Adugodi', path: '/best-digital-marketing-courses-adugodi' },
+
+    // Bihar
+    { name: 'Digital Marketing Classes Bihar', path: '/digital-marketing-classes-bihar' },
+    { name: 'Digital Marketing Course Bihar', path: '/digital-marketing-course-bihar' },
+    { name: 'Digital Marketing Online Class Bihar', path: '/digital-marketing-online-class-bihar' },
+    { name: 'Digital Marketing Course Online Bihar', path: '/digital-marketing-course-online-bihar' },
+    { name: 'Digital Marketing Training Bihar', path: '/digital-marketing-training-bihar' },
+    { name: 'Digital Marketing Certification Course Bihar', path: '/digital-marketing-certification-course-bihar' },
+    { name: 'Best Online Digital Marketing Courses Bihar', path: '/best-online-digital-marketing-courses-bihar' },
+
+    // Odisha
+    { name: 'Digital Marketing Classes Odisha', path: '/digital-marketing-classes-odisha' },
+    { name: 'Digital Marketing Online Class Odisha', path: '/digital-marketing-online-class-odisha' },
+    { name: 'Digital Marketing Course Online Odisha', path: '/digital-marketing-course-online-odisha' },
+    { name: 'Best Digital Marketing Courses Odisha', path: '/best-digital-marketing-courses-odisha' },
+
+    // Andhra Pradesh
+    { name: 'Digital Marketing Course Andhra Pradesh', path: '/digital-marketing-course-andhra-pradesh' },
+    { name: 'Digital Marketing Online Class Andhra Pradesh', path: '/digital-marketing-online-class-andhra-pradesh' },
+    { name: 'Digital Marketing Course Online Andhra Pradesh', path: '/digital-marketing-course-online-andhra-pradesh' },
+    { name: 'Best Digital Marketing Courses Andhra Pradesh', path: '/best-digital-marketing-courses-andhra-pradesh' },
+    { name: 'Digital Marketing Classes Andhra Pradesh', path: '/digital-marketing-classes-andhra-pradesh' },
+    { name: 'Digital Marketing Training Andhra Pradesh', path: '/digital-marketing-training-andhra-pradesh' },
+    { name: 'Digital Marketing Certification Course Andhra Pradesh', path: '/digital-marketing-certification-course-andhra-pradesh' },
+    { name: 'Best Online Digital Marketing Courses Andhra Pradesh', path: '/best-online-digital-marketing-courses-andhra-pradesh' },
+
+    // Arunachal Pradesh
+    { name: 'Digital Marketing Classes Arunachal Pradesh', path: '/digital-marketing-classes-arunachal-pradesh' },
+    { name: 'Digital Marketing Course Arunachal Pradesh', path: '/digital-marketing-course-arunachal-pradesh' },
+    { name: 'Digital Marketing Online Class Arunachal Pradesh', path: '/digital-marketing-online-class-arunachal-pradesh' },
+    { name: 'Digital Marketing Course Online Arunachal Pradesh', path: '/digital-marketing-course-online-arunachal-pradesh' },
+    { name: 'Best Digital Marketing Courses Arunachal Pradesh', path: '/best-digital-marketing-courses-arunachal-pradesh' },
+    { name: 'Digital Marketing Training Arunachal Pradesh', path: '/digital-marketing-training-arunachal-pradesh' },
+    { name: 'Digital Marketing Certification Course Arunachal Pradesh', path: '/digital-marketing-certification-course-arunachal-pradesh' },
+    { name: 'Best Online Digital Marketing Courses Arunachal Pradesh', path: '/best-online-digital-marketing-courses-arunachal-pradesh' },
+
+    // Assam
+    { name: 'Digital Marketing Classes Assam', path: '/digital-marketing-classes-assam' },
+    { name: 'Digital Marketing Course Assam', path: '/digital-marketing-course-assam' },
+    { name: 'Digital Marketing Online Class Assam', path: '/digital-marketing-online-class-assam' },
+    { name: 'Digital Marketing Course Online Assam', path: '/digital-marketing-course-online-assam' },
+    { name: 'Best Digital Marketing Courses Assam', path: '/best-digital-marketing-courses-assam' },
+    { name: 'Digital Marketing Training Assam', path: '/digital-marketing-training-assam' },
+    { name: 'Digital Marketing Certification Course Assam', path: '/digital-marketing-certification-course-assam' },
+    { name: 'Best Online Digital Marketing Courses Assam', path: '/best-online-digital-marketing-courses-assam' },
+
+    // Chhattisgarh
+    { name: 'Digital Marketing Classes Chhattisgarh', path: '/digital-marketing-classes-chhattisgarh' },
+    { name: 'Digital Marketing Course Chhattisgarh', path: '/digital-marketing-course-chhattisgarh' },
+    { name: 'Digital Marketing Online Class Chhattisgarh', path: '/digital-marketing-online-class-chhattisgarh' },
+    { name: 'Digital Marketing Course Online Chhattisgarh', path: '/digital-marketing-course-online-chhattisgarh' },
+    { name: 'Best Digital Marketing Courses Chhattisgarh', path: '/best-digital-marketing-courses-chhattisgarh' },
+    { name: 'Digital Marketing Training Chhattisgarh', path: '/digital-marketing-training-chhattisgarh' },
+    { name: 'Digital Marketing Certification Course Chhattisgarh', path: '/digital-marketing-certification-course-chhattisgarh' },
+    { name: 'Best Online Digital Marketing Courses Chhattisgarh', path: '/best-online-digital-marketing-courses-chhattisgarh' },
+
+    // Goa
+    { name: 'Digital Marketing Classes Goa', path: '/digital-marketing-classes-goa' },
+    { name: 'Digital Marketing Course Goa', path: '/digital-marketing-course-goa' },
+    { name: 'Digital Marketing Online Class Goa', path: '/digital-marketing-online-class-goa' },
+    { name: 'Digital Marketing Course Online Goa', path: '/digital-marketing-course-online-goa' },
+    { name: 'Best Digital Marketing Courses Goa', path: '/best-digital-marketing-courses-goa' },
+    { name: 'Digital Marketing Training Goa', path: '/digital-marketing-training-goa' },
+    { name: 'Digital Marketing Certification Course Goa', path: '/digital-marketing-certification-course-goa' },
+    { name: 'Best Online Digital Marketing Courses Goa', path: '/best-online-digital-marketing-courses-goa' },
+
+    // Gujarat
+    { name: 'Digital Marketing Classes Gujarat', path: '/digital-marketing-classes-gujarat' },
+    { name: 'Digital Marketing Course Gujarat', path: '/digital-marketing-course-gujarat' },
+    { name: 'Digital Marketing Online Class Gujarat', path: '/digital-marketing-online-class-gujarat' },
+    { name: 'Digital Marketing Course Online Gujarat', path: '/digital-marketing-course-online-gujarat' },
+    { name: 'Best Digital Marketing Courses Gujarat', path: '/best-digital-marketing-courses-gujarat' },
+    { name: 'Digital Marketing Training Gujarat', path: '/digital-marketing-training-gujarat' },
+    { name: 'Digital Marketing Certification Course Gujarat', path: '/digital-marketing-certification-course-gujarat' },
+    { name: 'Best Online Digital Marketing Courses Gujarat', path: '/best-online-digital-marketing-courses-gujarat' },
+
+    // Haryana
+    { name: 'Digital Marketing Classes Haryana', path: '/digital-marketing-classes-haryana' },
+    { name: 'Digital Marketing Course Haryana', path: '/digital-marketing-course-haryana' },
+    { name: 'Digital Marketing Online Class Haryana', path: '/digital-marketing-online-class-haryana' },
+    { name: 'Digital Marketing Course Online Haryana', path: '/digital-marketing-course-online-haryana' },
+    { name: 'Best Digital Marketing Courses Haryana', path: '/best-digital-marketing-courses-haryana' },
+    { name: 'Digital Marketing Training Haryana', path: '/digital-marketing-training-haryana' },
+    { name: 'Digital Marketing Certification Course Haryana', path: '/digital-marketing-certification-course-haryana' },
+    { name: 'Best Online Digital Marketing Courses Haryana', path: '/best-online-digital-marketing-courses-haryana' },
+
+    // Himachal Pradesh
+    { name: 'Digital Marketing Classes Himachal Pradesh', path: '/digital-marketing-classes-himachal-pradesh' },
+    { name: 'Digital Marketing Course Himachal Pradesh', path: '/digital-marketing-course-himachal-pradesh' },
+    { name: 'Digital Marketing Online Class Himachal Pradesh', path: '/digital-marketing-online-class-himachal-pradesh' },
+    { name: 'Digital Marketing Course Online Himachal Pradesh', path: '/digital-marketing-course-online-himachal-pradesh' },
+    { name: 'Best Digital Marketing Courses Himachal Pradesh', path: '/best-digital-marketing-courses-himachal-pradesh' },
+    { name: 'Digital Marketing Training Himachal Pradesh', path: '/digital-marketing-training-himachal-pradesh' },
+    { name: 'Digital Marketing Certification Course Himachal Pradesh', path: '/digital-marketing-certification-course-himachal-pradesh' },
+    { name: 'Best Online Digital Marketing Courses Himachal Pradesh', path: '/best-online-digital-marketing-courses-himachal-pradesh' },
+
+    // Jharkhand
+    { name: 'Digital Marketing Classes Jharkhand', path: '/digital-marketing-classes-jharkhand' },
+    { name: 'Digital Marketing Course Jharkhand', path: '/digital-marketing-course-jharkhand' },
+    { name: 'Digital Marketing Online Class Jharkhand', path: '/digital-marketing-online-class-jharkhand' },
+    { name: 'Digital Marketing Course Online Jharkhand', path: '/digital-marketing-course-online-jharkhand' },
+    { name: 'Best Digital Marketing Courses Jharkhand', path: '/best-digital-marketing-courses-jharkhand' },
+    { name: 'Digital Marketing Training Jharkhand', path: '/digital-marketing-training-jharkhand' },
+    { name: 'Digital Marketing Certification Course Jharkhand', path: '/digital-marketing-certification-course-jharkhand' },
+    { name: 'Best Online Digital Marketing Courses Jharkhand', path: '/best-online-digital-marketing-courses-jharkhand' },
+
+    // Karnataka
+    { name: 'Digital Marketing Classes Karnataka', path: '/digital-marketing-classes-karnataka' },
+    { name: 'Digital Marketing Course Karnataka', path: '/digital-marketing-course-karnataka' },
+    { name: 'Digital Marketing Online Class Karnataka', path: '/digital-marketing-online-class-karnataka' },
+    { name: 'Digital Marketing Course Online Karnataka', path: '/digital-marketing-course-online-karnataka' },
+    { name: 'Digital Marketing Training Karnataka', path: '/digital-marketing-training-karnataka' },
+    { name: 'Digital Marketing Certification Course Karnataka', path: '/digital-marketing-certification-course-karnataka' },
+    { name: 'Best Digital Marketing Courses Karnataka', path: '/best-digital-marketing-courses-karnataka' },
+    { name: 'Best Online Digital Marketing Courses Karnataka', path: '/best-online-digital-marketing-courses-karnataka' },
+
+    // Kerala
+    { name: 'Digital Marketing Classes Kerala', path: '/digital-marketing-classes-kerala' },
+    { name: 'Digital Marketing Course Kerala', path: '/digital-marketing-course-kerala' },
+    { name: 'Digital Marketing Online Class Kerala', path: '/digital-marketing-online-class-kerala' },
+    { name: 'Digital Marketing Course Online Kerala', path: '/digital-marketing-course-online-kerala' },
+    { name: 'Digital Marketing Training Kerala', path: '/digital-marketing-training-kerala' },
+    { name: 'Digital Marketing Certification Course Kerala', path: '/digital-marketing-certification-course-kerala' },
+    { name: 'Best Digital Marketing Courses Kerala', path: '/best-digital-marketing-courses-kerala' },
+    { name: 'Best Online Digital Marketing Courses Kerala', path: '/best-online-digital-marketing-courses-kerala' },
+
+    // Madhya Pradesh
+    { name: 'Digital Marketing Classes Madhya Pradesh', path: '/digital-marketing-classes-madhya-pradesh' },
+    { name: 'Digital Marketing Course Madhya Pradesh', path: '/digital-marketing-course-madhya-pradesh' },
+    { name: 'Digital Marketing Online Class Madhya Pradesh', path: '/digital-marketing-online-class-madhya-pradesh' },
+    { name: 'Digital Marketing Course Online Madhya Pradesh', path: '/digital-marketing-course-online-madhya-pradesh' },
+    { name: 'Digital Marketing Training Madhya Pradesh', path: '/digital-marketing-training-madhya-pradesh' },
+    { name: 'Digital Marketing Certification Course Madhya Pradesh', path: '/digital-marketing-certification-course-madhya-pradesh' },
+    { name: 'Best Digital Marketing Courses Madhya Pradesh', path: '/best-digital-marketing-courses-madhya-pradesh' },
+    { name: 'Best Online Digital Marketing Courses Madhya Pradesh', path: '/best-online-digital-marketing-courses-madhya-pradesh' },
+
+    // Maharashtra
+    { name: 'Digital Marketing Classes Maharashtra', path: '/digital-marketing-classes-maharashtra' },
+    { name: 'Digital Marketing Course Maharashtra', path: '/digital-marketing-course-maharashtra' },
+    { name: 'Digital Marketing Online Class Maharashtra', path: '/digital-marketing-online-class-maharashtra' },
+    { name: 'Digital Marketing Course Online Maharashtra', path: '/digital-marketing-course-online-maharashtra' },
+    { name: 'Digital Marketing Training Maharashtra', path: '/digital-marketing-training-maharashtra' },
+    { name: 'Digital Marketing Certification Course Maharashtra', path: '/digital-marketing-certification-course-maharashtra' },
+    { name: 'Best Digital Marketing Courses Maharashtra', path: '/best-digital-marketing-courses-maharashtra' },
+    { name: 'Best Online Digital Marketing Courses Maharashtra', path: '/best-online-digital-marketing-courses-maharashtra' },
+
+    // Manipur
+    { name: 'Digital Marketing Classes Manipur', path: '/digital-marketing-classes-manipur' },
+    { name: 'Digital Marketing Course Manipur', path: '/digital-marketing-course-manipur' },
+    { name: 'Digital Marketing Online Class Manipur', path: '/digital-marketing-online-class-manipur' },
+    { name: 'Digital Marketing Course Online Manipur', path: '/digital-marketing-course-online-manipur' },
+    { name: 'Digital Marketing Training Manipur', path: '/digital-marketing-training-manipur' },
+    { name: 'Digital Marketing Certification Course Manipur', path: '/digital-marketing-certification-course-manipur' },
+    { name: 'Best Digital Marketing Courses Manipur', path: '/best-digital-marketing-courses-manipur' },
+    { name: 'Best Online Digital Marketing Courses Manipur', path: '/best-online-digital-marketing-courses-manipur' },
   ];
 
   return (
-    <section className="bg-[#F8FAFC] py-24 relative overflow-hidden">
-      <div className="relative max-w-7xl mx-auto px-6">
-        <Reveal>
-          <div className="text-center mb-14">
-            <span className="inline-flex items-center gap-2 bg-[#1E40AF]/10 border border-[#1E40AF]/30 text-[#1E40AF] font-bold px-4 py-2 rounded-full text-xs mono mb-4 uppercase tracking-wider">
-              <FileText size={12} /> // LATEST BLOGS
-            </span>
-            <h2 className="text-4xl md:text-5xl font-extrabold text-[#0B1120] font-display mb-4">Our Blog</h2>
-          </div>
-        </Reveal>
-        <div className="grid md:grid-cols-3 gap-6">
-          {posts.map((post, i) => (
-            <Reveal key={post.id} delay={i * 100}>
-              <div className="bg-white border border-gray-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition group">
-                <div className="relative h-48 overflow-hidden">
-                  <img src={post.img} alt={post.title} className="w-full h-full object-cover group-hover:scale-110 transition duration-700" />
-                </div>
-                <div className="p-6">
-                  <p className="text-[10px] text-gray-500 mono mb-2">{post.date} • {post.tag}</p>
-                  <h3 className="font-bold text-lg text-[#0B1120] mb-3 leading-snug group-hover:text-[#1E40AF] transition">{post.title}</h3>
-                  <p className="text-gray-600 text-sm mb-4 line-clamp-2">{post.desc}</p>
-                  <span className="text-[#1E40AF] text-xs font-bold uppercase tracking-wider flex items-center gap-1">Read More <ArrowRight size={12} /></span>
-                </div>
+    <section className="relative py-24 overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1600&q=80"
+          alt="Blog Background"
+          className="w-full h-full object-cover"
+        />
+        {/* White Overlay */}
+        <div className="absolute inset-0 bg-white/90 backdrop-blur-sm"></div>
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-6">
+        {/* Heading */}
+        <div className="text-center mb-14">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#0B1120] uppercase tracking-wide">
+            BLOG'S
+          </h2>
+          <p className="text-gray-500 mt-3 text-sm">
+            Explore our latest articles & resources
+          </p>
+        </div>
+
+        {/* Links Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-[80px] max-h-[240px] overflow-y-auto gap-x-8 gap-y-0 max-w-6xl mx-auto">
+          {blogLinks.map((link, i) => (
+            <Link
+              key={i}
+              to={link.path}
+              className="flex items-center gap-3 group py-2 border-b border-gray-200/60 hover:border-[#1E40AF]/40 transition"
+            >
+              <div className="text-[#1E40AF] bg-blue-100 p-1.5 rounded-md group-hover:bg-[#1E40AF] group-hover:text-white transition-colors shrink-0">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <path d="M2 15h10"></path>
+                  <path d="m9 18 3-3-3-3"></path>
+                </svg>
               </div>
-            </Reveal>
+              <span className="text-[#0B1120] font-semibold group-hover:text-[#1E40AF] transition-colors text-base leading-snug">
+                {link.name}
+              </span>
+            </Link>
           ))}
         </div>
       </div>
@@ -1556,10 +1883,10 @@ function Footer() {
     <footer className="bg-[#05080F] text-white relative overflow-hidden border-t border-[#1E40AF]/25">
       <div className="absolute inset-0 grid-bg opacity-20" />
       <AuroraBG variant="brand" />
-      
+
       <div className="relative max-w-7xl mx-auto px-6 pt-16 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
-          
+
           {/* Brand & Contact Info */}
           <div className="lg:col-span-2">
             <Link to="/" className="inline-block mb-4">
@@ -1568,7 +1895,7 @@ function Footer() {
             <p className="text-sm text-white/50 leading-relaxed max-w-sm mb-6">
               Dive into our extensive training courses covering both IT and Digital Marketing, where you will gain expertise in coding and strategic marketing strategies essential for success in the modern digital world.
             </p>
-            
+
             <div className="space-y-3 text-sm text-white/60">
               <p className="flex items-center gap-2"><MapPin size={16} className="text-[#F59E0B]"/> Bengaluru, Bihar</p>
               <p className="flex items-center gap-2"><Phone size={16} className="text-[#F59E0B]"/> <a href="tel:+916200601678" className="hover:text-white transition">+91-6200601678</a></p>
@@ -1656,7 +1983,7 @@ function Footer() {
 
         </div>
       </div>
-      
+
       {/* Footer Bottom / Credits */}
       <div className="relative border-t border-white/5 py-6 flex flex-col md:flex-row items-center justify-between gap-4 max-w-7xl mx-auto px-6">
         <p className="text-xs text-white/30 mono text-center md:text-left">
@@ -1746,6 +2073,7 @@ export default function App() {
         <Navbar />
         <main className="flex-grow">
           <Routes>
+            {/* Main Pages */}
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/courses" element={<CoursesPage />} />
@@ -1755,7 +2083,175 @@ export default function App() {
             <Route path="/career-support" element={<CareerSupportPage />} />
             <Route path="/pay" element={<PayNowPage />} />
             <Route path="/contact" element={<ContactPage />} />
-            
+
+            {/* ✅ Original Digital Marketing Routes */}
+            <Route path="/best-digital-marketing-courses-adugodi" element={<DigitalMarketingAdugodi />} />
+            <Route path="/digital-marketing-online-class" element={<DigitalMarketingOnlineClass />} />
+            <Route path="/digital-marketing-course-online" element={<DigitalMarketingCourseOnline />} />
+
+            {/* ✅ NEW Blog Routes — General */}
+            <Route path="/best-digital-marketing-courses" element={<BestDigitalMarketingCourses />} />
+            <Route path="/digital-marketing-training" element={<DigitalMarketingTraining />} />
+            <Route path="/digital-marketing-course" element={<DigitalMarketingCourse />} />
+            <Route path="/digital-marketing-classes" element={<DigitalMarketingClasses />} />
+            <Route path="/digital-marketing-certification-course" element={<DigitalMarketingCertificationCourse />} />
+            <Route path="/best-online-digital-marketing-courses" element={<BestOnlineDigitalMarketingCourses />} />
+
+            {/* ✅ NEW Blog Routes — Bihar */}
+            <Route path="/digital-marketing-classes-bihar" element={<DigitalMarketingClassesBihar />} />
+            <Route path="/digital-marketing-course-bihar" element={<DigitalMarketingCourseBihar />} />
+            <Route path="/digital-marketing-online-class-bihar" element={<DigitalMarketingOnlineClassBihar />} />
+            <Route path="/digital-marketing-course-online-bihar" element={<DigitalMarketingCourseOnlineBihar />} />
+            <Route path="/digital-marketing-training-bihar" element={<DigitalMarketingTrainingBihar />} />
+            <Route path="/digital-marketing-certification-course-bihar" element={<DigitalMarketingCertificationCourseBihar />} />
+            <Route path="/best-online-digital-marketing-courses-bihar" element={<BestOnlineDigitalMarketingCoursesBihar />} />
+
+            {/* ✅ NEW Blog Routes — Odisha */}
+            <Route path="/digital-marketing-classes-odisha" element={<DigitalMarketingClassesOdisha />} />
+            <Route path="/digital-marketing-online-class-odisha" element={<DigitalMarketingOnlineClassOdisha />} />
+            <Route path="/digital-marketing-course-online-odisha" element={<DigitalMarketingCourseOnlineOdisha />} />
+            <Route path="/best-digital-marketing-courses-odisha" element={<BestDigitalMarketingCoursesOdisha />} />
+
+            {/* ✅ NEW Blog Routes — Andhra Pradesh */}
+            <Route path="/digital-marketing-classes-andhra-pradesh" element={<DigitalMarketingClassesAndhraPradesh />} />
+            <Route path="/digital-marketing-course-andhra-pradesh" element={<DigitalMarketingCourseAndhraPradesh />} />
+            <Route path="/digital-marketing-online-class-andhra-pradesh" element={<DigitalMarketingOnlineClassAndhraPradesh />} />
+            <Route path="/digital-marketing-course-online-andhra-pradesh" element={<DigitalMarketingCourseOnlineAndhraPradesh />} />
+            <Route path="/best-digital-marketing-courses-andhra-pradesh" element={<BestDigitalMarketingCoursesAndhraPradesh />} />
+            <Route path="/digital-marketing-training-andhra-pradesh" element={<DigitalMarketingTrainingAndhraPradesh />} />
+            <Route path="/digital-marketing-certification-course-andhra-pradesh" element={<DigitalMarketingCertificationCourseAndhraPradesh />} />
+            <Route path="/best-online-digital-marketing-courses-andhra-pradesh" element={<BestOnlineDigitalMarketingCoursesAndhraPradesh />} />
+
+            {/* ✅ NEW Blog Routes — Arunachal Pradesh */}
+            <Route path="/digital-marketing-classes-arunachal-pradesh" element={<DigitalMarketingClassesArunachalPradesh />} />
+            <Route path="/digital-marketing-course-arunachal-pradesh" element={<DigitalMarketingCourseArunachalPradesh />} />
+            <Route path="/digital-marketing-online-class-arunachal-pradesh" element={<DigitalMarketingOnlineClassArunachalPradesh />} />
+            <Route path="/digital-marketing-course-online-arunachal-pradesh" element={<DigitalMarketingCourseOnlineArunachalPradesh />} />
+            <Route path="/best-digital-marketing-courses-arunachal-pradesh" element={<BestDigitalMarketingCoursesArunachalPradesh />} />
+            <Route path="/digital-marketing-training-arunachal-pradesh" element={<DigitalMarketingTrainingArunachalPradesh />} />
+            <Route path="/digital-marketing-certification-course-arunachal-pradesh" element={<DigitalMarketingCertificationCourseArunachalPradesh />} />
+            <Route path="/best-online-digital-marketing-courses-arunachal-pradesh" element={<BestOnlineDigitalMarketingCoursesArunachalPradesh />} />
+
+            {/* ✅ NEW Blog Routes — Assam */}
+            <Route path="/digital-marketing-classes-assam" element={<DigitalMarketingClassesAssam />} />
+            <Route path="/digital-marketing-course-assam" element={<DigitalMarketingCourseAssam />} />
+            <Route path="/digital-marketing-online-class-assam" element={<DigitalMarketingOnlineClassAssam />} />
+            <Route path="/digital-marketing-course-online-assam" element={<DigitalMarketingCourseOnlineAssam />} />
+            <Route path="/best-digital-marketing-courses-assam" element={<BestDigitalMarketingCoursesAssam />} />
+            <Route path="/digital-marketing-training-assam" element={<DigitalMarketingTrainingAssam />} />
+            <Route path="/digital-marketing-certification-course-assam" element={<DigitalMarketingCertificationCourseAssam />} />
+            <Route path="/best-online-digital-marketing-courses-assam" element={<BestOnlineDigitalMarketingCoursesAssam />} />
+
+            {/* ✅ NEW Blog Routes — Chhattisgarh */}
+            <Route path="/digital-marketing-classes-chhattisgarh" element={<DigitalMarketingClassesChhattisgarh />} />
+            <Route path="/digital-marketing-course-chhattisgarh" element={<DigitalMarketingCourseChhattisgarh />} />
+            <Route path="/digital-marketing-online-class-chhattisgarh" element={<DigitalMarketingOnlineClassChhattisgarh />} />
+            <Route path="/digital-marketing-course-online-chhattisgarh" element={<DigitalMarketingCourseOnlineChhattisgarh />} />
+            <Route path="/best-digital-marketing-courses-chhattisgarh" element={<BestDigitalMarketingCoursesChhattisgarh />} />
+            <Route path="/digital-marketing-training-chhattisgarh" element={<DigitalMarketingTrainingChhattisgarh />} />
+            <Route path="/digital-marketing-certification-course-chhattisgarh" element={<DigitalMarketingCertificationCourseChhattisgarh />} />
+            <Route path="/best-online-digital-marketing-courses-chhattisgarh" element={<BestOnlineDigitalMarketingCoursesChhattisgarh />} />
+
+            {/* ✅ NEW Blog Routes — Goa */}
+            <Route path="/digital-marketing-classes-goa" element={<DigitalMarketingClassesGoa />} />
+            <Route path="/digital-marketing-course-goa" element={<DigitalMarketingCourseGoa />} />
+            <Route path="/digital-marketing-online-class-goa" element={<DigitalMarketingOnlineClassGoa />} />
+            <Route path="/digital-marketing-course-online-goa" element={<DigitalMarketingCourseOnlineGoa />} />
+            <Route path="/best-digital-marketing-courses-goa" element={<BestDigitalMarketingCoursesGoa />} />
+            <Route path="/digital-marketing-training-goa" element={<DigitalMarketingTrainingGoa />} />
+            <Route path="/digital-marketing-certification-course-goa" element={<DigitalMarketingCertificationCourseGoa />} />
+            <Route path="/best-online-digital-marketing-courses-goa" element={<BestOnlineDigitalMarketingCoursesGoa />} />
+
+            {/* ✅ NEW Blog Routes — Gujarat */}
+            <Route path="/digital-marketing-classes-gujarat" element={<DigitalMarketingClassesGujarat />} />
+            <Route path="/digital-marketing-course-gujarat" element={<DigitalMarketingCourseGujarat />} />
+            <Route path="/digital-marketing-online-class-gujarat" element={<DigitalMarketingOnlineClassGujarat />} />
+            <Route path="/digital-marketing-course-online-gujarat" element={<DigitalMarketingCourseOnlineGujarat />} />
+            <Route path="/best-digital-marketing-courses-gujarat" element={<BestDigitalMarketingCoursesGujarat />} />
+            <Route path="/digital-marketing-training-gujarat" element={<DigitalMarketingTrainingGujarat />} />
+            <Route path="/digital-marketing-certification-course-gujarat" element={<DigitalMarketingCertificationCourseGujarat />} />
+            <Route path="/best-online-digital-marketing-courses-gujarat" element={<BestOnlineDigitalMarketingCoursesGujarat />} />
+
+            {/* ✅ NEW Blog Routes — Haryana */}
+            <Route path="/digital-marketing-classes-haryana" element={<DigitalMarketingClassesHaryana />} />
+            <Route path="/digital-marketing-course-haryana" element={<DigitalMarketingCourseHaryana />} />
+            <Route path="/digital-marketing-online-class-haryana" element={<DigitalMarketingOnlineClassHaryana />} />
+            <Route path="/digital-marketing-course-online-haryana" element={<DigitalMarketingCourseOnlineHaryana />} />
+            <Route path="/best-digital-marketing-courses-haryana" element={<BestDigitalMarketingCoursesHaryana />} />
+            <Route path="/digital-marketing-training-haryana" element={<DigitalMarketingTrainingHaryana />} />
+            <Route path="/digital-marketing-certification-course-haryana" element={<DigitalMarketingCertificationCourseHaryana />} />
+            <Route path="/best-online-digital-marketing-courses-haryana" element={<BestOnlineDigitalMarketingCoursesHaryana />} />
+
+            {/* ✅ NEW Blog Routes — Himachal Pradesh */}
+            <Route path="/digital-marketing-classes-himachal-pradesh" element={<DigitalMarketingClassesHimachalPradesh />} />
+            <Route path="/digital-marketing-course-himachal-pradesh" element={<DigitalMarketingCourseHimachalPradesh />} />
+            <Route path="/digital-marketing-online-class-himachal-pradesh" element={<DigitalMarketingOnlineClassHimachalPradesh />} />
+            <Route path="/digital-marketing-course-online-himachal-pradesh" element={<DigitalMarketingCourseOnlineHimachalPradesh />} />
+            <Route path="/best-digital-marketing-courses-himachal-pradesh" element={<BestDigitalMarketingCoursesHimachalPradesh />} />
+            <Route path="/digital-marketing-training-himachal-pradesh" element={<DigitalMarketingTrainingHimachalPradesh />} />
+            <Route path="/digital-marketing-certification-course-himachal-pradesh" element={<DigitalMarketingCertificationCourseHimachalPradesh />} />
+            <Route path="/best-online-digital-marketing-courses-himachal-pradesh" element={<BestOnlineDigitalMarketingCoursesHimachalPradesh />} />
+
+            {/* ✅ NEW Blog Routes — Jharkhand */}
+            <Route path="/digital-marketing-classes-jharkhand" element={<DigitalMarketingClassesJharkhand />} />
+            <Route path="/digital-marketing-course-jharkhand" element={<DigitalMarketingCourseJharkhand />} />
+            <Route path="/digital-marketing-online-class-jharkhand" element={<DigitalMarketingOnlineClassJharkhand />} />
+            <Route path="/digital-marketing-course-online-jharkhand" element={<DigitalMarketingCourseOnlineJharkhand />} />
+            <Route path="/best-digital-marketing-courses-jharkhand" element={<BestDigitalMarketingCoursesJharkhand />} />
+            <Route path="/digital-marketing-training-jharkhand" element={<DigitalMarketingTrainingJharkhand />} />
+            <Route path="/digital-marketing-certification-course-jharkhand" element={<DigitalMarketingCertificationCourseJharkhand />} />
+            <Route path="/best-online-digital-marketing-courses-jharkhand" element={<BestOnlineDigitalMarketingCoursesJharkhand />} />
+
+            {/* ✅ NEW Blog Routes — Karnataka */}
+            <Route path="/digital-marketing-classes-karnataka" element={<DigitalMarketingClassesKarnataka />} />
+            <Route path="/digital-marketing-course-karnataka" element={<DigitalMarketingCourseKarnataka />} />
+            <Route path="/digital-marketing-online-class-karnataka" element={<DigitalMarketingOnlineClassKarnataka />} />
+            <Route path="/digital-marketing-course-online-karnataka" element={<DigitalMarketingCourseOnlineKarnataka />} />
+            <Route path="/digital-marketing-training-karnataka" element={<DigitalMarketingTrainingKarnataka />} />
+            <Route path="/digital-marketing-certification-course-karnataka" element={<DigitalMarketingCertificationCourseKarnataka />} />
+            <Route path="/best-digital-marketing-courses-karnataka" element={<BestDigitalMarketingCoursesKarnataka />} />
+            <Route path="/best-online-digital-marketing-courses-karnataka" element={<BestOnlineDigitalMarketingCoursesKarnataka />} />
+
+            {/* ✅ NEW Blog Routes — Kerala */}
+            <Route path="/digital-marketing-classes-kerala" element={<DigitalMarketingClassesKerala />} />
+            <Route path="/digital-marketing-course-kerala" element={<DigitalMarketingCourseKerala />} />
+            <Route path="/digital-marketing-online-class-kerala" element={<DigitalMarketingOnlineClassKerala />} />
+            <Route path="/digital-marketing-course-online-kerala" element={<DigitalMarketingCourseOnlineKerala />} />
+            <Route path="/digital-marketing-training-kerala" element={<DigitalMarketingTrainingKerala />} />
+            <Route path="/digital-marketing-certification-course-kerala" element={<DigitalMarketingCertificationKerala />} />
+            <Route path="/best-digital-marketing-courses-kerala" element={<BestDigitalMarketingCoursesKerala />} />
+            <Route path="/best-online-digital-marketing-courses-kerala" element={<BestOnlineDigitalMarketingCoursesKerala />} />
+
+            {/* ✅ NEW Blog Routes — Madhya Pradesh */}
+            <Route path="/digital-marketing-classes-madhya-pradesh" element={<DigitalMarketingClassesMadhyaPradesh />} />
+            <Route path="/digital-marketing-course-madhya-pradesh" element={<DigitalMarketingCourseMadhyaPradesh />} />
+            <Route path="/digital-marketing-online-class-madhya-pradesh" element={<DigitalMarketingOnlineClassMadhyaPradesh />} />
+            <Route path="/digital-marketing-course-online-madhya-pradesh" element={<DigitalMarketingCourseOnlineMadhyaPradesh />} />
+            <Route path="/digital-marketing-training-madhya-pradesh" element={<DigitalMarketingTrainingMadhyaPradesh />} />
+            <Route path="/digital-marketing-certification-course-madhya-pradesh" element={<DigitalMarketingCertificationMadhyaPradesh />} />
+            <Route path="/best-digital-marketing-courses-madhya-pradesh" element={<BestDigitalMarketingCoursesMadhyaPradesh />} />
+            <Route path="/best-online-digital-marketing-courses-madhya-pradesh" element={<BestOnlineDigitalMarketingCoursesMadhyaPradesh />} />
+
+            {/* ✅ NEW Blog Routes — Maharashtra */}
+            <Route path="/digital-marketing-classes-maharashtra" element={<DigitalMarketingClassesMaharashtra />} />
+            <Route path="/digital-marketing-course-maharashtra" element={<DigitalMarketingCourseMaharashtra />} />
+            <Route path="/digital-marketing-online-class-maharashtra" element={<DigitalMarketingOnlineClassMaharashtra />} />
+            <Route path="/digital-marketing-course-online-maharashtra" element={<DigitalMarketingCourseOnlineMaharashtra />} />
+            <Route path="/digital-marketing-training-maharashtra" element={<DigitalMarketingTrainingMaharashtra />} />
+            <Route path="/digital-marketing-certification-course-maharashtra" element={<DigitalMarketingCertificationMaharashtra />} />
+            <Route path="/best-digital-marketing-courses-maharashtra" element={<BestDigitalMarketingCoursesMaharashtra />} />
+            <Route path="/best-online-digital-marketing-courses-maharashtra" element={<BestOnlineDigitalMarketingCoursesMaharashtra />} />
+
+            {/* ✅ NEW Blog Routes — Manipur */}
+            <Route path="/digital-marketing-classes-manipur" element={<DigitalMarketingClassesManipur />} />
+            <Route path="/digital-marketing-course-manipur" element={<DigitalMarketingCourseManipur />} />
+            <Route path="/digital-marketing-online-class-manipur" element={<DigitalMarketingOnlineClassManipur />} />
+            <Route path="/digital-marketing-course-online-manipur" element={<DigitalMarketingCourseOnlineManipur />} />
+            <Route path="/digital-marketing-training-manipur" element={<DigitalMarketingTrainingManipur />} />
+            <Route path="/digital-marketing-certification-course-manipur" element={<DigitalMarketingCertificationManipur />} />
+            <Route path="/best-digital-marketing-courses-manipur" element={<BestDigitalMarketingCoursesManipur />} />
+            <Route path="/best-online-digital-marketing-courses-manipur" element={<BestOnlineDigitalMarketingCoursesManipur />} />
+
             {/* Policy Pages */}
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms" element={<TermsPage />} />
